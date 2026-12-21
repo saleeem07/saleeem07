@@ -1,6 +1,6 @@
 # ☕ What’s poppin, devs?
 **Player:** Fahadullah Salim  
-**lvl:** 21 (and grinding…)  
+**lvl:** 22 (and grinding…)  
 
 ⚡ **devchip**: If you can read this, it means I haven’t broken production yet.  
 
@@ -24,15 +24,15 @@ Currently diving into **startups, AI, and full stack projects**.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/salim07/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/linkedin.svg" width="40" style="color:#0A66C2;" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="https://twitter.com/yourhandle" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/x.svg" width="40" style="color:#FFFFFF;" alt="X"/>
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="https://github.com/Saleeem07" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v8/icons/github.svg" width="40" style="color:#FFFFFF;" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
@@ -58,15 +58,36 @@ Currently diving into **startups, AI, and full stack projects**.
 ---
 
 ### 📊 GitHub Stats
-![Saleem's GitHub stats](https://github-readme-stats.vercel.app/api?username=Saleeem07&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Saleeem07&layout=compact&theme=radical)  
-![GitHub Streak](https://streak-stats.demolab.com?user=Saleeem07&theme=radical&hide_border=false)  
-![Trophies](https://github-profile-trophy.vercel.app/?username=Saleeem07&theme=radical&no-frame=false&no-bg=true&margin-w=4)  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Saleeem07&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saleeem07&layout=compact&theme=radical" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Saleeem07&theme=radical&hide_border=false" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Saleeem07&theme=radical&no-frame=false&no-bg=true&margin-w=4&column=6" alt="GitHub Trophies" />
+</p>  
 
 ---
 
 ### 🐍 Contribution Snake
-![Snake animation](https://github.com/Saleeem07/Saleeem07/blob/output/github-contribution-grid-snake.svg)
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Saleeem07/Saleeem07/output/github-contribution-grid-snake-dark.svg"
+    />
+    <img
+      alt="Contribution Snake"
+      src="https://raw.githubusercontent.com/Saleeem07/Saleeem07/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
 
 ---
 
